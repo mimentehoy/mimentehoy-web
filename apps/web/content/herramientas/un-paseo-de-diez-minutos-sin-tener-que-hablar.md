@@ -1,7 +1,7 @@
 ---
 titulo: "Un paseo de diez minutos, sin tener que hablar"
 slug: "un-paseo-de-diez-minutos-sin-tener-que-hablar"
-seccion: "autismo"
+seccion: "alzheimer"
 fecha: "2026-12-19"
 descripcion: "Proponer una vuelta de diez minutos hombro con hombro, sin obligación de charlar, ayuda a un familiar con depresión a moverse con menos presión."
 categoria: "Depresión"
